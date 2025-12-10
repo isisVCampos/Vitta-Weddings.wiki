@@ -1,0 +1,2 @@
+O mercado de casamentos exige alto nível de organização e personalização. Cerimonialistas precisam controlar prazos, fornecedores, contratos, itens e orçamentos de forma precisa. Atualmente, a ausência de uma ferramenta centralizada aumenta o risco de falhas, retrabalho e prejuízos para a experiência dos noivos.
+Este projeto visa desenvolver um sistema web integrado que digitalize toda a gestão de eventos matrimoniais, otimizando processos, reduzindo erros e oferecendo uma experiência mais fluida para os profissionais e clientes.
